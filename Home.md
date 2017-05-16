@@ -1,0 +1,1 @@
+This is a basic chat application that implements the Pusher Web Service. Pusher is a web services that uses web sockets enabling real time functionality. Users can sign up and create rooms. Data is stored to firebase. Currently, the main functionality consists of messages displaying to the screen of anyone who has joined the same 'room'.
